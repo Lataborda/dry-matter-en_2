@@ -1,2 +1,4 @@
-Pillow==13.0.0
-streamlit==1.69.0
+Pillow==13.0.0; python_version >= "3.11"
+Pillow==12.3.0; python_version < "3.11"
+streamlit==1.69.0; python_version >= "3.11"
+streamlit==1.65.0; python_version < "3.11"
